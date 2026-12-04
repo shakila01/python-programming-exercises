@@ -42,6 +42,6 @@ This repository brings together my hands-on Python exercises and assignments in 
 Clone the repository and run any Python script directly:
 
 ```bash
-git clone [https://github.com/shakila01/python-programming-exercises.git](https://github.com/shakila01/python-programming-exercises.git)
+git clone https://github.com/shakila01/python-programming-exercises.git
 cd python-programming-exercises
 python Homework-01/example.py
