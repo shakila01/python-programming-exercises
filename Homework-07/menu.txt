@@ -1,0 +1,5 @@
+1 Pizza 250000
+2 Burger 180000
+3 Pasta 200000
+4 Coffee 80000
+5 Tea 50000

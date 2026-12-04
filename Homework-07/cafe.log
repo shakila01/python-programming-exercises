@@ -1,0 +1,19 @@
+2026-10-31 04:36:37,733 - INFO - Information of food id 1 with name Pizza was read.
+2026-10-31 04:36:37,733 - INFO - Information of food id 2 with name Burger was read.
+2026-10-31 04:36:37,733 - INFO - Information of food id 3 with name Pasta was read.
+2026-10-31 04:36:37,733 - INFO - Information of food id 4 with name Coffee was read.
+2026-10-31 04:36:37,733 - INFO - Information of food id 5 with name Tea was read.
+2026-10-31 04:36:59,322 - INFO - Information of food id 1 with name Pizza was read.
+2026-10-31 04:36:59,323 - INFO - Information of food id 2 with name Burger was read.
+2026-10-31 04:36:59,323 - INFO - Information of food id 3 with name Pasta was read.
+2026-10-31 04:36:59,323 - INFO - Information of food id 4 with name Coffee was read.
+2026-10-31 04:36:59,323 - INFO - Information of food id 5 with name Tea was read.
+2026-10-31 04:37:05,977 - INFO - Information of food id 1 with name Pizza was read.
+2026-10-31 04:37:05,998 - INFO - Information of food id 2 with name Burger was read.
+2026-10-31 04:37:05,998 - INFO - Information of food id 3 with name Pasta was read.
+2026-10-31 04:37:05,998 - INFO - Information of food id 4 with name Coffee was read.
+2026-10-31 04:37:05,998 - INFO - Information of food id 5 with name Tea was read.
+2026-10-31 04:37:45,939 - INFO - 1 of Coffee was added.
+2026-10-31 04:38:03,996 - WARNING - Invalid quantity: 0
+2026-10-31 04:38:12,880 - INFO - 5 of Tea was added.
+2026-10-31 04:39:42,970 - INFO - Invoice was printed. Total: 330000
