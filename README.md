@@ -28,7 +28,6 @@ This repository brings together my hands-on Python exercises and assignments in 
 | `Homework-06` | Session 06 exercises & problem solving |
 | `Homework-07` | Session 07 exercises & problem solving |
 | `Homework-08` | Session 08 exercises & problem solving |
-| `Homework-09` | Session 09 exercises & problem solving *(add folder when ready)* |
 | `Homework-10` | Session 10 exercises & final tasks |
 
 ## 🧠 Key Concepts Practiced
